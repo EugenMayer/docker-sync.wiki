@@ -1,4 +1,4 @@
-Use the sample-setup desribed here and try it yourself
+Use the sample-setup [described here](https://github.com/EugenMayer/docker_sync/wiki/Tests)  and try it yourself
 
 This writes on a folder which is share/synced
 ```
