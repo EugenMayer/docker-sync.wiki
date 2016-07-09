@@ -43,3 +43,35 @@ syncs:
     # optional: use this to switch to fswatch verbose mode
     watch_args: '-v'
 ```
+
+## docker-compose.yml
+The sync-name, like fullexample in the example, is the container-name you should mount.
+So in your docker-compose.yml you would add
+
+```
+version: "2"
+services:
+  someapp:
+    image: alpine
+    container_name: 'fullexample_app'
+    # that the important thing
+    volumes_from:
+      - container:fullexample:rw # will be mounted on /var/www
+    command: ['watch', '-n1', 'cat /var/www/somefile.txt']
+  otherapp:
+    image: alpine
+    container_name: 'simpleexample_app'
+    command: ['watch', '-n1', 'cat /app/code/somefile.txt']
+    # thats the important thing
+    volumes_from:
+      - container:simpleexample:rw # will be mounted on /app/code
+
+# thats the important thing
+volumes:
+  fullexample:
+    external: true
+  simpleexample:
+    external: true
+```
+
+That's it, so just define that the volumes are created externally and then reference the volumes in your containers. Done.
