@@ -1,3 +1,6 @@
+**0.0.8** Fix unison startup
+- Fixed isseu during unison startup #4
+
 **0.0.7** Convinience / Bugfixes
 - Fixed container-re-usage issue
 - **add the possibility to map user/group on sync**
