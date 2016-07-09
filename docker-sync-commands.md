@@ -2,7 +2,7 @@
 ## sync
 ## list
 
-## clear
+## clean
 After you are done and probably either want to free up space or switch to a different project you might want to release the sync containers and volumes by
 
 ```
