@@ -19,3 +19,5 @@ real	0m 0.15s
 user	0m 0.02s
 sys	0m 0.13s
 ```
+
+**So the result**: No difference between shared and not shared. That's what we want. And thats faster then anything else.
