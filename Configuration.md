@@ -1,10 +1,10 @@
 ## docker-sync.yml
-The file docker-sync.yml should be placed in the top-level folder of your project, so docker-sync can find it.
+The file docker-sync.yml should be placed in the top-level folder of your project, so docker-sync can find it. The configuration will be searched from the point your run docker-sync from, traversing up the path tree
+
 In there, you usually configure one ( or more ) sync points.
 
 Below are all the available options, simple examples can be found in the [docker-sync-boilerplate](https://github.com/EugenMayer/docker-sync-boilerplate)
 ```
-# for a simpler example, see the boilerplate at https://github.com/EugenMayer/docker-sync-boilerplate
 options:
   # optional, activate this if you need to debug something, default is false
   verbose: true
