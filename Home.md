@@ -19,6 +19,7 @@ Also advanced topics
 ---
 
 ## Installation
+[![Gem Version](https://badge.fury.io/rb/docker-sync.svg)](https://badge.fury.io/rb/docker-sync)
 
 ```
 gem install docker-sync
