@@ -69,6 +69,7 @@ Without the following projects, this project would be empty space and worth noth
  - [unison](https://www.cis.upenn.edu/~bcpierce/unison/)
  - [thor](https://github.com/erikhuda/thor)
  - [Homebrew](http://brew.sh/)
+ - [docker-compose](https://github.com/xeger/docker-compose)
 
 ## Contributions
 **Hell yes**. Pull-requests, Feedback, Bug-Issues are very welcome.
