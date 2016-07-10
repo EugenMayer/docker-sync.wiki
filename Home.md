@@ -36,13 +36,12 @@ For more see [[installation|1. Installation]]
 
 1. Create a ```docker-sync.yml``` configuration in your project root, see [[configuration|2. Configuration]]
 1. Adjust your ```docker-compose.yml``` [[as explained here|2. Configuration]]
-1. Cool new stuff: run ```docker-sync-stack start``` to start sync services and docker-compose at the same time
-
-Alternatively to ```docker-sync-stack start``` you can do it manually 
-
 1. start the syncronisation with ```docker-sync start``` and let docker-sync run in the background
 1. In a new shell run after you started docker-sync ```docker-compose up```
 
+Alternatively to ```docker-sync start``` you can do it all in one step
+
+1. run ```docker-sync-stack start``` to start sync services and docker-compose at the same time
 
 
 **You can now boldly change your code and it will all end up int the app-containers**
