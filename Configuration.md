@@ -4,12 +4,15 @@ The file docker-sync.yml should be placed in the top-level folder of your projec
 In there, you usually configure one ( or more ) sync points.
 
 Below are all the available options, simple examples can be found in the [docker-sync-boilerplate](https://github.com/EugenMayer/docker-sync-boilerplate)
+
+** Be sure to use a sync-name which is unique, since it will be a container name. Do not use your app name, but rather app-sync
 ```
 options:
   # optional, activate this if you need to debug something, default is false
   verbose: true
 syncs:
-  fullexample:
+  # IMPORTANT: this name must be unique and should NOT match your real applciation container name! 
+  fullexample-sync:
     # which folder to watch / sync from - you can use tiled, it will get expanded. Be aware the then trailing slash makes a difference
     # if you add them, only the inner parts of the folder gets synced, otherwise the parent folder will be synced as top-level folder
     src: './data1'
@@ -56,7 +59,7 @@ services:
     container_name: 'fullexample_app'
     # that the important thing
     volumes_from:
-      - container:fullexample:rw # will be mounted on /var/www
+      - container:fullexample-sync:rw # will be mounted on /var/www
     command: ['watch', '-n1', 'cat /var/www/somefile.txt']
   otherapp:
     image: alpine
@@ -64,13 +67,13 @@ services:
     command: ['watch', '-n1', 'cat /app/code/somefile.txt']
     # thats the important thing
     volumes_from:
-      - container:simpleexample:rw # will be mounted on /app/code
+      - container:simpleexample-sync:rw # will be mounted on /app/code
 
 # thats the important thing
 volumes:
-  fullexample:
+  fullexample-sync:
     external: true
-  simpleexample:
+  simpleexample-sync:
     external: true
 ```
 
