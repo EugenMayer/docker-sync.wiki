@@ -1,19 +1,22 @@
-Introduction under [http://docker-sync.io](http://docker-sync.io)
-
 ## Docker Sync
 
-* [[1. Installation|1. Installation]]
-* [[2. Configuration|2. Configuration]]
-* [[2.1. Docker-sync commands|2.1 Docker sync Commands]]
-* [[3. Tests|3. Tests]]
-* [[4. Performance|4. Performance]]
-* [[5. Changelog|5. Changelog]]
+Introduction under <http://docker-sync.io>
+
+##TOC
+
+[[1. Installation|1. Installation]]
+[[2. Configuration|2. Configuration]]
+[[2.1. Docker-sync commands|2.1 Docker sync Commands]]
+[[3. Tests|3. Tests]]
+[[4. Performance|4. Performance]]
+[[5. Changelog|5. Changelog]]
 
 Also advanced topics
 * [[Alternatives to docker sync]]
 * [[Behind the scenes]]
 * [[Docker sync as library]]
 
+---
 
 ## Installation
 
@@ -22,11 +25,11 @@ gem install docker-sync
 brew install fswatch
 ```
 
-For more see [[installation|1. Installation]] in the wiki
+For more see [[installation|1. Installation]]
 
 ## Boilerplate / Quickstart
 
-[See the Boilerplate](https://github.com/EugenMayer/docker-sync-boilerplate) for a simple, working example : 
+[See the boilerplate](https://github.com/EugenMayer/docker-sync-boilerplate) for a simple, working example : 
 
 ## Usage
 
