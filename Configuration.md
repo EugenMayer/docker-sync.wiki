@@ -5,7 +5,7 @@ In there, you usually configure one ( or more ) sync points.
 
 Below are all the available options, simple examples can be found in the [docker-sync-boilerplate](https://github.com/EugenMayer/docker-sync-boilerplate)
 
-** IMPORTANT: Be sure to use a sync-name which is unique, since it will be a container name. Do not use your app name, but rather app-sync**
+**IMPORTANT: Be sure to use a sync-name which is unique, since it will be a container name. Do not use your app name, but rather app-sync**
 
 ```
 options:
