@@ -1,6 +1,13 @@
 ## Docker Sync
 
-Yet the [README](https://github.com/EugenMayer/docker_sync/blob/master/README.md) is the only source of truth for documentation, but it is planed to split the README into several WIKI topics.
+* [[1. Installation|1. Installation]]
+* [[2. Configuration|2. Configuration]]
+* [[2.1. Docker-sync commands|2.1 Docker sync Commands]]
+* [[3. Tests|3. Tests]]
+* [[4. Performance|4. Performance]]
+* [[5. Changelog|5. Changelog]]
 
-**This wiki is public editable, feel free to be bold and help migrating the README, add docs or whatever**
-There is never too much or wrong!
+Also advanced topics
+* [[Alternatives to docker sync]]
+* [[Behind the scenes]]
+* [[Docker sync as library]]
