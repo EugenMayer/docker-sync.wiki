@@ -8,14 +8,14 @@ Performance: In general, at least 3 times slower then **RSYNC**, ofter even more
 
 #### Rsync
 Performance: Exactly the performance you would have without shares. Perfect!
- - [docker-dev-osx](https://github.com/brikis98/docker-osx-dev) (rsync, vbox only)
+ - [docker-dev-osx](https://github.com/brikis98/docker-osx-dev) (rsync, vbox only) - Hint: If you are happy with docker-machine and virtual box, this is a pretty solid alternative. It has been there for ages and is most probably pretty advanced. For me, it was no choice, since neither i want to stick to VBox nor it has support for docker-for-mac
 
-Hint: If you are happy with docker-machine and virtual box, this is a pretty solid alternative. It has been there for ages and is most probably pretty advanced. For me, it was no choice, since neither i want to stick to VBox nor it has support for docker-for-mac
 #### Unison
-Performance: The same as rsync, so normal container speed, no performance impac. Two way sync
+Performance: The same as rsync, so normal container speed, no performance impact. Two way sync
  - [Hodor](https://github.com/gansbrest/hodor) (should be as fast as rsync?)
 
-Hint: You can chose to use unison with docker-sync by adding sync_strategy: 'unison' to an sync-point
+Hint: You can chose to use unison with docker-sync by adding sync_strategy: 'unison' to an sync-point also
+
 ####Native
 
 Performance: I had everything, from 2-100 times slower then NFS and even more compared to rsync. **Useless**
