@@ -1,3 +1,5 @@
+Introduction under [http://docker-sync.io](http://docker-sync.io)
+
 ## Docker Sync
 
 * [[1. Installation|1. Installation]]
@@ -12,7 +14,6 @@ Also advanced topics
 * [[Behind the scenes]]
 * [[Docker sync as library]]
 
-Introduction under [http://docker-sync.io](http://docker-sync.io)
 
 ## Installation
 
