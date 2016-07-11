@@ -19,13 +19,14 @@ require 'docker-sync/update_check'
 
 config_path = DockerSyncConfig::project_config_path
 @sync_manager = Docker_Rsync::SyncManager.new(:config_path => config_path)
-@sync_manager.run()
+@sync_manager.run() # do not call .join_threads now
 
+#### your stuff here
 system('my-bash-script.sh')
 some_ruby_logic()
 system('other-tasks.sh')
 
-
+### debootsrapping
 begin
   @sync_manager.join_threads
 rescue SystemExit, Interrupt
