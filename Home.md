@@ -48,6 +48,11 @@ Alternatively to ```docker-sync start``` you can do it all in one step
 **You can now boldly change your code and it will all end up int the app-containers**
 
 For cleanup see [[cleanup|2.1 sync commands]]
+
+## Scripting with docker-sync
+
+If you want to run customer logic right after docker-sync started, use it as a library. Its pretty simple, just se here [[Scripting with docker sync]]
+
 ## Development
 **You need to customize?** In short, check [[development|6. Development]] its simple.
 
@@ -72,7 +77,7 @@ See [[performance|4. Performance]] in the Wiki
 **So the result**: No difference between shared and not shared. That's what we want. And thats faster then anything else.
 
 ## Other usages with docker-sync
-- [[Docker sync as library]]
+- [[Scripting with docker sync]]
 
 ## Thanks to
 Without the following projects, this project would be empty space and worth nothing. All the credits to them
