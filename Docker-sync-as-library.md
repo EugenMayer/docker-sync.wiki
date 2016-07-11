@@ -27,17 +27,17 @@ system('other-tasks.sh')
 
 
 begin
- rescue SystemExit, Interrupt
-      say_status 'shutdown', 'Shutting down...', :blue
+  @sync_manager.join_threads
+rescue SystemExit, Interrupt
+  say_status 'shutdown', 'Shutting down...', :blue
 
-      @sync_manager.stop
-      @compose_manager.stop
-    rescue Exception => e
+  @sync_manager.stop
+rescue Exception => e
 
-      puts "EXCEPTION: #{e.inspect}"
-      puts "MESSAGE: #{e.message}"
+  puts "EXCEPTION: #{e.inspect}"
+  puts "MESSAGE: #{e.message}"
 
-    end
+end
 ```
 
 That is basically it. Fairly easy, i would say
