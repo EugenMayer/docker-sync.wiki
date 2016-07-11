@@ -47,6 +47,19 @@ Alternatively to ```docker-sync start``` you can do it all in one step
 **You can now boldly change your code and it will all end up int the app-containers**
 
 For cleanup see [[cleanup|2.1 Docker sync Commands]]
+## Development
+**You need to customize?** In short, check [[development|6. Development]] its simple.
+
+**You miss something?**
+- You do not like rsync/unison, you do like NFS more? Or you like to try using ```docker cp``` instead of the other? 
+- You like to use a different watcher as fswatch (cli) or implement your own fsevents?
+
+Please do **not start** a other, new project like the mentioned [[alternatives|Alternatives to docker sync]] - which do differ basically in exactly that. Rather pick up [[development|6. Development]] and
+ - add NFS as a sync strategy and add a "fsevents propagator" as a watch-strategy
+ - implement ```docker cp``` as a sync strategy
+ - implement your own watcher or use a dummy watcher ( disabled ) and use an external one and just run ```docker-sync sync``` in your project root
+
+**Lets join efforts, finally. Seriously :)**
 
 ## Tests (sync and performance)
 See [[test|3. Tests]] in the Wiki
