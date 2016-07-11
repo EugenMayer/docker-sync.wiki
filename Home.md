@@ -11,6 +11,8 @@ Introduction under <http://docker-sync.io>
 * [[3. Tests|3. Tests]]
 * [[4. Performance|4. Performance]]
 * [[5. Changelog|5. Changelog]]
+* [[6. Development|6. Development]]
+* [[7. Script your own logic|7. Scripting with docker sync]]
 
 Also advanced topics
 * [[Alternatives to docker sync]]
