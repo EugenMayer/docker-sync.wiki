@@ -17,8 +17,8 @@ Introduction under <http://docker-sync.io>
 Also advanced topics
 * [[Alternatives to docker sync]]
 * [[Behind the scenes]]
-* [[Docker sync as library]]
-
+* [[Scripting|7. Scripting with docker sync]]
+* [[Contributing|6. Development]]
 ---
 
 ## Installation
