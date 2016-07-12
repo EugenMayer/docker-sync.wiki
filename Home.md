@@ -54,7 +54,7 @@ For cleanup see [[cleanup|2.1 sync commands]]
 
 ## Scripting with docker-sync
 
-If you want to run customer logic right after docker-sync started, use it as a library. Its pretty simple, just se here [[Scripting with docker sync]]
+If you want to run customer logic right after docker-sync started, use it as a library. Its pretty simple, just se here [[Scripting with docker sync|7. Scripting with docker sync]]
 
 ## Development
 **You need to customize?** In short, check [[development|6. Development]] its simple.
