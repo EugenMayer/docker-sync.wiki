@@ -80,7 +80,7 @@ See [[performance|4. Performance]] in the Wiki
 **So the result**: No difference between shared and not shared. That's what we want. And thats faster then anything else.
 
 ## Other usages with docker-sync
-- [[Scripting with docker sync]]
+- [[Scripting with docker-sync / docker-sync as a library|7. Scripting with docker sync]]
 
 ## Thanks to
 Without the following projects, this project would be empty space and worth nothing. All the credits to them
