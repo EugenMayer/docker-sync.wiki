@@ -38,6 +38,7 @@ For more see [[installation|1. Installation]]
 
 ## Usage
 
+1. Be sure to check the [strategies guide](https://github.com/EugenMayer/docker-sync/wiki/8.-Strategies) to chose the right for you
 1. Create a ```docker-sync.yml``` configuration in your project root, see [[configuration|2. Configuration]]
 1. Adjust your ```docker-compose.yml``` [[as explained here|2. Configuration]]
 1. start the syncronisation with ```docker-sync start``` and let docker-sync run in the background
