@@ -49,7 +49,7 @@ Alternatively to ```docker-sync start``` you can do it all in one step
 1. run ```docker-sync-stack start``` to start sync services and docker-compose at the same time
 
 
-**You can now boldly change your code and it will all end up int the app-containers**
+**You can now boldly change your code and it will all end up in the app-containers**
 
 For cleanup see [[cleanup|2.1 sync commands]]
 
