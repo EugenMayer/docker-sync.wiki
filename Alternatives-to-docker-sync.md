@@ -16,6 +16,11 @@ Performance: The same as rsync, so normal container speed, no performance impact
 
 Hint: You can chose to use unison with docker-sync by adding sync_strategy: 'unison' to an sync-point also
 
+### OSXFS
+Usually tries to implement complete transperent, dual-sidede ( host container, container host ) sync. 
+ - [docker-magic-sync](https://github.com/mickaelperrin/docker-magic-sync)
+Hint: For now not reliable due to bugs in osxfs
+
 ####Native
 
 Performance: I had everything, from 2-100 times slower then NFS and even more compared to rsync. **Useless**
