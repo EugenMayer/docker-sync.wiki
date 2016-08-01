@@ -13,7 +13,7 @@ Introduction under <http://docker-sync.io>
 * [[5. Changelog|5. Changelog]]
 * [[6. Development|6. Development]]
 * [[7. Script your own logic|7. Scripting with docker sync]]
-* [[8. Available Sync Strategies|8.-Strategies]]
+* [[8. Sync Strategies Guide|8.-Strategies]]
 
 Also advanced topics
 * [[Alternatives to docker sync]]
