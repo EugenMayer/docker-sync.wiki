@@ -1,4 +1,4 @@
-## [0.1.0+] (old) unison to (new) unison
+## `0.1.0+` (old) unison to (new) unison
 
 Starting with the 0.1.0 release, the old unison strategy has been replaced with `unison-unox`, while the old one is renamed to `unison-singlesided`. This was decided since there are only benefits in the full transparent sync from and to the app containers, compared to `singlesided` syncing only to the app container.
 
@@ -10,7 +10,7 @@ You do not need to change anything, it will work out of the box, offering you a 
 ### Staying with the old unison ( now unison-singlesided )
 Just rename the strategy from unison to unison-singlesided . Thats it
 
-## 0.1.0+ unison-dualside has been removed - replaced by unison-unox
+## `0.1.0+` unison-dualside has been removed - replaced by unison-unox
 
 If you have used unison-dualside beforehand, you know have to switch to the strategy 'unison', which stands for unison-unox, a transparent 2 way sync. To do so:
 
