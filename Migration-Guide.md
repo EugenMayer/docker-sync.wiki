@@ -16,3 +16,7 @@ If you have used unison-dualside beforehand, you know have to switch to the stra
 
 1. Rename your strategy to 'unison'
 1. remove the follwing options: sync_host_port, unison-dualside_host_ip, unison-dualside_host_server_port
+
+## `0.1.0+` Docker_rsync:SyncManager became Docker_sync:SyncManager
+
+Due to this refactor, if you used docker-sync as a script for scaffolding, you will need to fix this referece
