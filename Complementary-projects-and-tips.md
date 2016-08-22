@@ -43,4 +43,5 @@ syncs:
         - "-ignore='Path var/cache/*'"    # don't share the cache
         - "-ignore='Path var/sessions/*'" # we don't need the sessions locally
         - "-ignore='Path node_modules/*'" # remove this if you need code completion
+        # - "-ignore='Path vendor/*'"     # we could ignore the composer vendor folder, but then you won't have code completion in your IDE
 ```
