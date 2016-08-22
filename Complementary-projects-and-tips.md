@@ -22,3 +22,25 @@ then create a simple function in your `.zshrc`:
 		/usr/local/bin/composer "$@"
 	fi
     }
+
+## Ignore files in your IDE
+It's a good idea to add the temporary sync files to your IDE's ignore list to prevent your IDE from indexing them all the time or showing up in search results. In case of unison and PHPStorm for example just go to Preferences -> File Types -> Ignore files and folders and add ```*.unison*``` to the pattern.
+
+## Don't sync everything
+You should only sync files that you really need on both the host and client side. You will see that the sync performance will improve drastically when you ignore unnecessary files. How and which files to ignore depends on your syncing strategy (rsync/unison/...) and your project.
+
+Example for a PHP Symfony project using unison:
+
+```
+# docker-sync.yml
+syncs:
+  appcode-unison-sync:
+    ...
+    sync_args:
+        - "-ignore='Path .idea'"          # no need to send PHPStorm config to container
+        - "-ignore='Path .git'"           # ignore the main .git repo
+        - "-ignore='BelowPath .git'"      # also ignore .git repos in subfolders such as in composer vendor dirs
+        - "-ignore='Path var/cache/*'"    # don't share the cache
+        - "-ignore='Path var/sessions/*'" # we don't need the sessions locally
+        - "-ignore='Path node_modules/*'" # remove this if you need code completion
+```
