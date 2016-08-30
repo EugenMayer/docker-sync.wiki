@@ -39,7 +39,7 @@ For more see [[installation|1. Installation]]
 
 ## Usage
 
-1. Be sure to check the [strategies guide](https://github.com/EugenMayer/docker-sync/wiki/8.-Strategies) to chose the right for you
+1. Be sure to check the [strategies guide](https://github.com/EugenMayer/docker-sync/wiki/8.-Strategies) to pick the right one for you
 1. Create a ```docker-sync.yml``` configuration in your project root, see [[configuration|2. Configuration]]
 1. Adjust your ```docker-compose.yml``` [[as explained here|2. Configuration]]
 1. start the syncronisation with ```docker-sync start``` and let docker-sync run in the background
@@ -54,12 +54,12 @@ Alternatively to ```docker-sync start``` you can do it all in one step
 
 For cleanup see [[cleanup|2.1 sync commands]]
 
-## Scripting with docker-sync
+## Scripting with docker-sync / scaffolding
 
-If you want to run customer logic right after docker-sync started, use it as a library. Its pretty simple, just se here [[Scripting with docker sync|7. Scripting with docker sync]]
+If you want to run custom logic right after docker-sync started, use it as a library. Its pretty simple, just se here [[Scripting with docker sync|7. Scripting with docker sync]]
 
 ## Development
-**You need to customize?** In short, check [[development|6. Development]] its simple.
+**You need to customize?** In short, check [[development|6. Development]] its fairly simple.
 
 **You miss something?**
 - You do not like rsync/unison, you do like NFS more? Or you like to try using ```docker cp``` instead of the other? 
