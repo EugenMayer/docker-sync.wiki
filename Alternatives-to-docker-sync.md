@@ -2,8 +2,9 @@ This is a list of alternatives i know about, grouped by technology. Feel free to
 
 #### NFS
 Performance: In general, at least 3 times slower than **RSYNC**, often even more
- - [Dinghy](https://github.com/codekitchen/dinghy) (docker-machine only)
- - [dlite](https://github.com/nlf/dlite) (docker-machine only)
+ - [Dinghy](https://github.com/codekitchen/dinghy) (docker-machine only, no docker for mac)
+ - [dlite](https://github.com/nlf/dlite) (docker-machine only, no docker for mac)
+ - [dusty](dusty.gc.com) (docker-machine only, no docker for mac)
 
 #### Rsync
 Performance: Exactly the performance you would have without shares. Perfect!
@@ -20,7 +21,7 @@ Usually tries to implement complete transparent, dual-sided ( host container, co
  - [docker-magic-sync](https://github.com/mickaelperrin/docker-magic-sync)
 Hint: For now is not reliable due to bugs in osxfs
 
-####Native
+#### Native
 Performance: I had everything, from 2-100 times slower then NFS and even more compared to rsync. **Useless**
  - dockertoolbox: virtualBox / fusion (native, horribly slow)
  - docker for mac (osxfs, 2/3 slower then NFS)
