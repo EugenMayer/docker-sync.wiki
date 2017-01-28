@@ -4,7 +4,7 @@ This is a list of alternatives i know about, grouped by technology. Feel free to
 Performance: In general, at least 3 times slower than **RSYNC**, often even more
  - [Dinghy](https://github.com/codekitchen/dinghy) (docker-machine only, no docker for mac)
  - [dlite](https://github.com/nlf/dlite) (docker-machine only, no docker for mac)
- - [dusty](dusty.gc.com) (docker-machine only, no docker for mac)
+ - [dusty](http://dusty.gc.com/) (docker-machine only, no docker for mac)
 
 #### Rsync
 Performance: Exactly the performance you would have without shares. Perfect!
