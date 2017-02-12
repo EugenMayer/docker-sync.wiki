@@ -20,6 +20,7 @@ Also advanced topics
 * [[Behind the scenes]]
 * [[Scripting|7. Scripting with docker sync]]
 * [[Contributing|6. Development]]
+* [[Complimentary Projects and Tools|Complementary-projects-and-tips]]
 
 ---
 
