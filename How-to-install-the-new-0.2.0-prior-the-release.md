@@ -3,7 +3,7 @@ If you want to help us testing the new 0.2.0 release, you can install it manuall
 ## installation of 0.2.0-beta1
 
     git clone -b release/0.2.0 https://github.com/EugenMayer/docker-sync
-    ./deploy_locally.sh
+    ./docker-sync/deploy_locally.sh
 
 ## go back to the stable 0.1.5
 
