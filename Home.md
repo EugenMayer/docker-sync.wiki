@@ -8,6 +8,7 @@ Introduction under <http://docker-sync.io>
 * [[2. Configuration|2. Configuration]]
 * [[2.1. docker-sync commands|2.1 sync commands]]
 * [[2.2. docker-sync-stack commands|2.2 sync stack commands]]
+* [[2.3. daemon mode|2.2 2.3-daemon-mode]]
 * [[3. Tests|3. Tests]]
 * [[4. Performance|4. Performance]]
 * [[5. Changelog|5. Changelog]]
