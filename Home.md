@@ -5,6 +5,7 @@ Introduction under <http://docker-sync.io>
 ##TOC
 
 * [[1. Installation|1. Installation]]
+* [[1.2 Upgrade Guide|1.2-Upgrade-Guide]]
 * [[2. Configuration|2. Configuration]]
 * [[2.1. docker-sync commands|2.1 sync commands]]
 * [[2.2. docker-sync-stack commands|2.2 sync stack commands]]
