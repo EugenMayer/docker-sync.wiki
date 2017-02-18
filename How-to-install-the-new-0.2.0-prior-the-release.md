@@ -12,5 +12,5 @@ If you want to help us testing the new 0.2.0 release, you can install it manuall
 
 ## go back to the stable 0.1.5
 
-    gem uninstall docker-sync -v 0.2.0-beta2
+    gem uninstall docker-sync -v 0.2.0-beta5
     gem install docker-sync
