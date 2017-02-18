@@ -2,9 +2,9 @@ If you want to help us testing the new 0.2.0 release, you can install it manuall
 
 ## easy pre-published version
 
-   gem install -v0.2.0.beta5 docker-sync
+    gem install -v0.2.0.beta5 docker-sync
 
-## installation of 0.2.0-beta1
+## installation of 0.2.0 (latest, from source)
 
     git clone -b release/0.2.0 https://github.com/EugenMayer/docker-sync
     cd ./docker-sync/
