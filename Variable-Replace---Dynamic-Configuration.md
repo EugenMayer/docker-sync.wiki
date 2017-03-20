@@ -12,6 +12,7 @@ The environment variables work the same as they do with docker-compose.
 This allows for simplifying your setup, as you are now able to change the project dependent
 values instead of modifying yaml files for each project.
 
+Hint: You can change the default file using `DOCKER_SYNC_ENV_FILE`, e.g. if .env is already used for something else, you could use `.docker-sync-env` by setting `export DOCKER_SYNC_ENV_FILE=.docker-sync-env`
 
 ```bash
 # contents of your .env file
