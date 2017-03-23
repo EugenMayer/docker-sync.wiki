@@ -22,7 +22,7 @@ Also advanced topics
 * [[Behind the scenes]]
 * [[Scripting|7. Scripting with docker sync]]
 * [[Contributing|6. Development]]
-* [[Complimentary Projects and Tools|Complementary-projects-and-tips]]
+* [[Complementary Projects and Tools|Complementary-projects-and-tips]]
 * [[Keep your docker-compose.yml portable|Keep-your-docker-compose.yml-portable]]
 * [[Variable Replacement / Dynamic configuration|Variable-Replace---Dynamic-Configuration]]
 
