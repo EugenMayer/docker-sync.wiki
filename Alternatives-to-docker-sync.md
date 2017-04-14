@@ -14,7 +14,7 @@ Performance: Exactly the performance you would have without shares. Perfect!
 Performance: Same as rsync, same normal container speed, no performance impact. Two way sync
  - [Hodor](https://github.com/gansbrest/hodor) (should be as fast as rsync?)
 
-Hint: You can chose to use Unison with docker-sync by adding sync_strategy: 'unison' to a sync-point too
+Hint: You can choose to use Unison with docker-sync by adding sync_strategy: 'unison' to a sync-point too
 
 ### osxfs
 Usually tries to implement complete transparent, dual-sided ( host container, container host ) sync. 
