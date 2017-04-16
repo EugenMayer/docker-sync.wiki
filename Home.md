@@ -2,7 +2,7 @@
 
 Introduction under <http://docker-sync.io>
 
-##TOC
+## TOC
 
 * [[1. Installation|1. Installation]]
 * [[1.2 Upgrade Guide|1.2-Upgrade-Guide]]
