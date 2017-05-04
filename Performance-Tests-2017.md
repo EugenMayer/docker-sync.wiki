@@ -57,7 +57,7 @@ sys	0m 0.91s
 
 # Docker-sync - Strategy: Native_osx
 Get this repo and this boilerplate project
-````
+```
 git clone https://github.com/EugenMayer/docker-sync-boilerplate
 cd docker-sync-boilerplate/native_osx
 docker-sync-stack start
