@@ -5,7 +5,8 @@ Test: writing 100MB
 |---|---|---|---|
 | Docker-toolbox - Fusion  | 12.31s  |  0.24s | 0.32s  |   
 | docker for mac  |  20.55s |  0.36s |  0.28s |   
-| docker for mac :cached |  tba |  tba |  tba |   
+| docker for mac edge |  18.12s |  0.27s |  0.19s |   
+| docker for mac edge :cached |  17.65s |  0.21s |  0.22s |   
 -----
 
 **Those below is how the tests were made and how to reproduce them:**
@@ -67,7 +68,7 @@ docker-sync-stack start
 ## Vmware Fusion
 
 ```
-docker exec -it nativeosx_app-unison_1 dd if=/dev/zero of=/var/www/test.dat bs=1024 count=100000
+docker exec -it nativeosx_app-unison_1 time dd if=/dev/zero of=/var/www/test.dat bs=1024 count=100000
 100000+0 records in
 100000+0 records out
 real	0m 0.32s
