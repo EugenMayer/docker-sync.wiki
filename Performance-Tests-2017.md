@@ -73,6 +73,7 @@ real	0m 0.32s
 user	0m 0.02s
 sys	0m 0.24s
 ```
+
 **0.32s**
 ## docker for mac
 
@@ -88,7 +89,7 @@ sys	0m 0.25s
 
 # Docker-Sync - Strategy: Unison
 Get this repo and this boilerplate project
-````
+```
 git clone https://github.com/EugenMayer/docker-sync-boilerplate
 cd docker-sync-boilerplate/unison
 docker-sync-stack start
