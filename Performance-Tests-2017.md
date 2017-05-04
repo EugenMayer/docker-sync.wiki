@@ -28,7 +28,7 @@ docker-machine create --driver vmwarefusion --vmwarefusion-cpu-count 2 --vmwaref
 - CPUs
 
 # Native implementations
-Those tests run without docker-sync or anything, just plain what you get out of the bax
+Those tests run without docker-sync or anything, just plain what you get out of the box
 
 ## vmware-fusion - native
 ```
