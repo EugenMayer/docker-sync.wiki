@@ -1,4 +1,15 @@
-### Pre-Setup
+# Results
+
+|   | Native  | Unison  | Native_osx  |
+|---|---|---|---|---|
+| docker-toolbox - Fusion  | 12.31s  |  0.24s | 0.32s  |   
+| docker for mac  |  20.55s |  0.36s |  0.28s |   
+
+-----
+
+**Those below is how the tests were made and how to reproduce them:**
+
+### Setup
 Test-Hardware
  - i76600u
  - 16GB
@@ -82,11 +93,18 @@ git clone https://github.com/EugenMayer/docker-sync-boilerplate
 cd docker-sync-boilerplate/unison
 docker-sync-stack start
 ```
+## vmware fusion
+
+```
+docker exec -it unison_app-unison_1 time dd if=/dev/zero of=/var/www/test.dat bs=1024 count=100000
+100000+0 records in
+100000+0 records out
+real	0m 0.24s
+user	0m 0.01s
+sys	0m 0.23s
+```
 
 ## docker for mac
-- 8GB Ram
-- 2 CPUs
-
 ```
 docker exec -it unison_app-unison_1 time dd if=/dev/zero of=/var/www/test.dat bs=1024 count=100000
 100000+0 records in
@@ -96,3 +114,4 @@ user	0m 0.01s
 sys	0m 0.26s
 ```
 **0.36s**
+
