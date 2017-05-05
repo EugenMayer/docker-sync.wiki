@@ -6,7 +6,7 @@ Test: writing 100MB
 | Docker-toolbox - Fusion  | 12.31s  |  0.24s | 0.32s  |   
 | docker for mac  |  20.55s |  0.36s |  0.28s |   
 | docker for mac edge |  18.12s |  0.27s |  0.19s |   
-| docker for mac edge :cached |  17.65s |  0.21s |  0.22s |   
+| docker for mac edge [:cached](https://blog.docker.com/2017/05/user-guided-caching-in-docker-for-mac/) |  17.65s |  0.21s |  0.22s |   
 -----
 
 **Those below is how the tests were made and how to reproduce them:**
