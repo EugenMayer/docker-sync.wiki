@@ -45,6 +45,7 @@ real	0m 3.37s
 user	0m 0.00s
 sys	0m 2.09s
 ```
+**3.37s**
 
 ## vmware-fusion - native
 ```
