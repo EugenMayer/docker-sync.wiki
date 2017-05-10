@@ -138,9 +138,9 @@ sys	0m 0.23s
 docker exec -it unison_app-unison_1 time dd if=/dev/zero of=/var/www/test.dat bs=1024 count=100000
 100000+0 records in
 100000+0 records out
-real	0m 0.36s
-user	0m 0.01s
-sys	0m 0.26s
+real	0m 0.24s
+user	0m 0.04s
+sys	0m 0.16s
 ```
 **0.36s**
 
