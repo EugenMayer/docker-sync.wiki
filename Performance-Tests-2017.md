@@ -5,7 +5,7 @@ Test: writing 100MB
 |---|---|---|---|
 | Docker-toolbox - Fusion  | 8.70s  |  0.22s | [n/a](https://github.com/EugenMayer/docker-sync/issues/346)  |   
 | Docker-toolbox - VBox  | 3.37s  |  0.26s | [n/a](https://github.com/EugenMayer/docker-sync/issues/346)  |
-| docker for mac  |  20.55s |  0.36s |  0.28s |   
+| docker for mac  |  20.55s |  0.24s |  0.28s |   
 | docker for mac edge |  18.12s |  0.27s |  0.19s |   
 | docker for mac edge [:cached](https://blog.docker.com/2017/05/user-guided-caching-in-docker-for-mac/) |  17.65s |  0.21s |  0.22s |   
 -----
