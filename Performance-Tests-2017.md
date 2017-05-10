@@ -32,6 +32,20 @@ docker-machine create --driver vmwarefusion --vmwarefusion-cpu-count 2 --vmwaref
 # Native implementations
 Those tests run without docker-sync or anything, just plain what you get out of the box
 
+## virtualbox - native
+```
+ docker-machine create --driver virtualbox --virtualbox-cpu-count 2 --virtualbox-disk-size 20000 --virtualbox-memory "8000" vbox
+```
+
+```
+docker run -it -v /Users/em/test:/var/www alpine time dd if=/dev/zero of=/var/www/test.dat bs=1024 count=100000
+100000+0 records in
+100000+0 records out
+real	0m 3.37s
+user	0m 0.00s
+sys	0m 2.09s
+```
+
 ## vmware-fusion - native
 ```
 docker run -it -v /Users/em/test:/var/www alpine time dd if=/dev/zero of=/var/www/test.dat bs=1024 count=100000                                       
