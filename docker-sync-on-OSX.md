@@ -1,0 +1,13 @@
+## Dependencies ( should get installed automatically on first start )
+With native_osx we do no longer have any host dependencies.
+
+## Advanced / optional
+
+Optionally, if you do not want to use unison or want a better rsync or use unison (than the built-in OS X one)
+```
+brew install unison
+brew install unox
+brew install rsync
+```
+
+[Homebrew aka brew](http://brew.sh/) is a tool you need under OSX to install / easy compile other tools. You can use other tools/ways to install or compile fswatch, but those are out of scope for this docs. All we need is the binary in PATH.
