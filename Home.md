@@ -5,6 +5,9 @@ Introduction under <http://docker-sync.io>
 ## TOC
 
 * [[1. Installation|1. Installation]]
+  * [OSX](https://github.com/EugenMayer/docker-sync/wiki/docker-sync-on-OSX)
+  * [Linux](https://github.com/EugenMayer/docker-sync/wiki/docker-sync-on-Linux)
+  * [Windows](https://github.com/EugenMayer/docker-sync/wiki/docker-sync-on-Windows)
 * [[1.2 Upgrade Guide|1.2-Upgrade-Guide]]
 * [[2. Configuration|2. Configuration]]
 * [[2.1. docker-sync commands|2.1 sync commands]]
