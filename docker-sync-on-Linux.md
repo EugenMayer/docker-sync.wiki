@@ -1,1 +1,1 @@
-tba
+> *Linux support is still to be considered BETA - do not get to crazy if we have bugs!*
