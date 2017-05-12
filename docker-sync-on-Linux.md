@@ -41,6 +41,8 @@ log file = /var/log/rsync.log
 port = 10872
 ```
 
+and then run the following 2 command:
+
 ```bash
 $ sudo systemctl enable rsync.service
 Synchronizing state of rsync.service with SysV init with /lib/systemd/systemd-sysv-install...
@@ -48,3 +50,5 @@ Executing /lib/systemd/systemd-sysv-install enable rsync
 
 $ sudo systemctl start rsync.service
 ```
+
+You should need to do this one, since the service will automatically start from the next reboot.
