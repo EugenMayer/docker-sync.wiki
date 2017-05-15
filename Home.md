@@ -36,7 +36,6 @@ Also advanced topics
 
 ```
 gem install docker-sync
-brew install fswatch
 ```
 
 For more see [[installation|1. Installation]]
