@@ -27,4 +27,4 @@ and that should be enough to get you up and running using unison.
 
 ### Using rsync strategy
 
-`rsync` strategy is not currently supported, but it can be done. If you need this, please see #386, and send us some help.
+`rsync` strategy is not currently supported under linux, but it can be done. If you need this, please see [#386](https://github.com/EugenMayer/docker-sync/issues/386), and send us some help.
