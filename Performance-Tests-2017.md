@@ -77,7 +77,7 @@ sys	0m 1.06s
 Get this repo and this boilerplate project
 ```
 git clone https://github.com/EugenMayer/docker-sync-boilerplate
-cd docker-sync-boilerplate/native_osx
+cd docker-sync-boilerplate/default
 docker-sync-stack start
 ```
 
