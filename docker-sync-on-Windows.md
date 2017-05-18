@@ -26,7 +26,8 @@ This guide provides detailed instructions on getting docker-sync running on Ubun
 	https://docs.docker.com/engine/installation/linux/ubuntu/
 	*Note the docker server doesn't work on WSL - we will expose Docker for Windows to WSL later
 #### 6. Install Docker Compose
-	Follow these instructions to install docker-compose in WSL bash:
+	`sudo apt install docker-compose`
+	Or if that does not work, follow these instructions in WSL bash:
 	https://docs.docker.com/compose/install/
 #### 7. Install Ruby and Ruby-dev
 	sudo apt-get install ruby ruby-dev
