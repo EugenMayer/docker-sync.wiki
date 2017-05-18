@@ -32,7 +32,7 @@ This guide provides detailed instructions on getting docker-sync running on Ubun
 	sudo gem install docker-sync
 #### 9. Set your docker host as an ENV variable	
 	Add 'export DOCKER_HOST=tcp://127.0.0.1:2375' or whatever your docker host is to your .bashrc
-	*note on docker for windows setting I had to check 'Expose daemon on tcp://localhost:2375 without TLS' 
+	*note in Docker for Windows settings check 'Expose daemon on tcp://localhost:2375 without TLS' to expose docker to WSL
 #### 10. Install Unison
 	sudo apt-get install ocaml
 	sudo apt-get install make
