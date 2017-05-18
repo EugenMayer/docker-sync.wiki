@@ -22,17 +22,17 @@ This guide provides detailed instructions on getting docker-sync running on Ubun
 	Update the OS - sudo apt-get update
                     sudo apt-get upgrade	
 #### 5. Install Docker
-	https://docs.docker.com/engine/installation/linux/ubuntu/
-	Note the docker server doesn't work on WSL
+	[https://docs.docker.com/engine/installation/linux/ubuntu/]
+	*Note the docker server doesn't work on WSL - we will expose Docker for Windows to WSL later
 #### 6. Install Docker Compose
-	https://docs.docker.com/compose/install/
+	[https://docs.docker.com/compose/install/]
 #### 7. Install Ruby and Ruby-dev
 	sudo apt-get install ruby ruby-dev
 #### 8. Install docker-sync
 	sudo gem install docker-sync
 #### 9. Set your docker host as an ENV variable	
 	Add 'export DOCKER_HOST=tcp://127.0.0.1:2375' or whatever your docker host is to your .bashrc
-	*note in Docker for Windows settings check 'Expose daemon on tcp://localhost:2375 without TLS' to expose docker to WSL
+	*Note in Docker for Windows settings check 'Expose daemon on tcp://localhost:2375 without TLS' to expose docker to WSL
 #### 10. Install Unison
 	sudo apt-get install ocaml
 	sudo apt-get install make
