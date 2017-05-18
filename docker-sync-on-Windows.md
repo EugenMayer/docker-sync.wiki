@@ -43,7 +43,9 @@ This guide provides detailed instructions on getting docker-sync running on Ubun
 	sudo cp src/unison /usr/local/bin/unison
 	sudo cp src/unison-fsmonitor /usr/local/bin/unison-fsmonitor
 #### 11. Profit?
-	docker-sync should now work with the unison strategy.
+
+	You now have a working version of docker-sync via the unison strategy. In your home directory in WSL you can link your projects from windows (/mnt/c/blah/blah/) and run docker-sync or docker-sync-stack. The rest of your workflow should be the same as before in either cmd or powershell, or some other windows terminal.
+
 #### 12. Sample docker-syc.yml
 ```
 	version: "2"
