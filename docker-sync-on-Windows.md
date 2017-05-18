@@ -5,7 +5,7 @@
 This guide provides detailed instructions on getting docker-sync running on Ubuntu Bash for Windows (WSL). This guide likely contains errors and assumptions that may not be correct for your configuration. That said, it should get you up and running with minimal tweaks.
 
 ### My Setup
-* Windows 10 Pro 1703 (creators update) recommended
+* Windows 10 Pro 1703 (creators update) **REQUIRED**
 * Docker for Windows 17.03.1-ce-win10 (11972) stable
 
 ### Directions
