@@ -17,6 +17,9 @@ This guide provides detailed instructions on getting docker-sync running on Ubun
 	Settings -> For Developers -> Ensure developer mode is selected	
 #### 3. Install Bash for Windows
 	Open command prompt and type 'lxrun /install'
+        
+**If bash for windows was already installed before the creators update you may need to [re-install](https://blogs.msdn.microsoft.com/commandline/2016/10/19/wsl-adds-ubuntu-16-04-xenial-support/) it to get the latest distro**
+
 #### 4. Launch and update Ubuntu
 	Bash on Ubuntu Windows is now an 'app' on your system. Launch it
 	Update the OS - sudo apt-get update
