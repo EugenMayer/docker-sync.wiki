@@ -1,5 +1,5 @@
 ## Dependencies ( should get installed automatically on first start )
-With native_osx we do no longer have any host dependencies.
+With native_osx we no longer have any host dependencies.
 
 ## Advanced / optional
 
