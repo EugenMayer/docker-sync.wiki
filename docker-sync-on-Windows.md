@@ -40,8 +40,7 @@ This guide provides detailed instructions on getting docker-sync running on Ubun
 	Add 'export DOCKER_HOST=tcp://127.0.0.1:2375' or whatever your docker host is to your .bashrc
 	*Note in Docker for Windows settings check 'Expose daemon on tcp://localhost:2375 without TLS' to expose docker to WSL
 #### 10. Install Unison
-	sudo apt-get install ocaml
-	sudo apt-get install make
+	sudo apt-get install ocaml make emacs
 	wget https://github.com/bcpierce00/unison/archive/2.48.4.tar.gz
 	tar xvf 2.48.4.tar.gz
 	cd unison-2.48.4
