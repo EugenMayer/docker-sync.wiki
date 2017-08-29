@@ -20,6 +20,7 @@ Hint: You can choose to use Unison with docker-sync by adding sync_strategy: 'un
 Usually tries to implement complete transparent, dual-sided ( host container, container host ) sync. 
  - [docker-magic-sync](https://github.com/mickaelperrin/docker-magic-sync)
 Hint: For now is not reliable due to bugs in osxfs
+ - [docker-sync](https://docker-sync.io) yes we actually now implement osxfs based sync with native_osx as strategy, being the default synce 0.4.x
 
 #### Native
 Performance: I had everything, from 2-100 times slower then NFS and even more compared to rsync. **Useless**
