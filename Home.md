@@ -8,6 +8,7 @@ Introduction under <http://docker-sync.io>
   * [OSX](https://github.com/EugenMayer/docker-sync/wiki/docker-sync-on-OSX)
   * [Linux](https://github.com/EugenMayer/docker-sync/wiki/docker-sync-on-Linux)
   * [Windows](https://github.com/EugenMayer/docker-sync/wiki/docker-sync-on-Windows)
+  * [Freebsd](https://github.com/EugenMayer/docker-sync/wiki/docker-sync-on-freebsd)
 * [[1.2 Upgrade Guide|1.2-Upgrade-Guide]]
 * [[2. Configuration|2. Configuration]]
 * [[2.1. docker-sync commands|2.1 sync commands]]
