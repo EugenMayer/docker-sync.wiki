@@ -30,3 +30,7 @@ You might need to specify `sync_host_allow`, this will let the rsync daemon know
 ### Using `unison`
 
 `unison` could be supported on FreeBSD, but it wasn't tested yet.
+
+### Using `native_osx`
+
+This strategy is no supported, its OSX only
