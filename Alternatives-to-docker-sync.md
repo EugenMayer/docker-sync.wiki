@@ -1,4 +1,4 @@
-This is a list of alternatives I know about, grouped by technology. Feel free to add ones i've missed.
+This is a list of alternatives I know about, grouped by technology. Feel free to add ones I've missed.
 
 #### NFS
 Performance: In general, at least 3 times slower than **RSYNC**, often even more
