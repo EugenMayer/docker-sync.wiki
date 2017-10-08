@@ -6,7 +6,8 @@ With native_osx we no longer have any host dependencies.
 Optionally, if you do not want to use unison or want a better rsync or use unison (than the built-in OS X one)
 ```
 brew install unison
-brew install unox
+brew tap eugenmayer/dockersync
+brew install eugenmayer/dockersync/unox
 brew install rsync
 ```
 
