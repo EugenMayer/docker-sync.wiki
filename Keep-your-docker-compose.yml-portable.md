@@ -1,7 +1,7 @@
-Most of you do not want to inject docker-sync specific things into the production `docker-compose.yml` to keep it portable. There is a good way to achieve this very cleanly - on you should have done already for development, called docker-compose overrides
+Most of you do not want to inject docker-sync specific things into the production `docker-compose.yml` to keep it portable. There is a good way to achieve this very cleanly based on docker-compose overrides.
 
-1. Create a `docker-compose.yml` ( you most proably have that one ) - that is your production file. Do not change anything here, just keep it like you would run for produciton
-1. Create a `docker-compose-dev.yml` - this is were you put your overrides into. You will add the external volume and the mount here, also adding other development ENV variables you might need anyway
+1. Create a `docker-compose.yml` (you might already have that one) - that is your production file. Do not change anything here, just keep it the way you would run your production environment.
+1. Create a `docker-compose-dev.yml` - this is where you put your overrides into. You will add the external volume and the mount here, also adding other development ENV variables you might need anyway
 
 start your compose using
 
@@ -9,10 +9,16 @@ start your compose using
 docker-compose -f docker-compose.yml -f docker-compose-dev.yml up
 ```
 
-To simplify this, there is an [feature undergo](https://github.com/EugenMayer/docker-sync/issues/41) to let `docker-sync-stack` support this out of the box, by simply do
+If you only have macOS- and Linux-based development environments, create `docker-compose-Linux.yml` and `docker-compose-Darwin.yml` to put your OS-specific overrides into. Then you may start up your dev environment as:
+
+```bash
+docker-compose -f docker-compose.yml -f docker-compose-$(uname -s).yml up
+```
+
+You can simplify this command by creating an appropriate [shell alias](https://en.wikipedia.org/wiki/Alias_(command)) or a [Makefile](https://en.wikipedia.org/wiki/Makefile). There is also a [feature undergo](https://github.com/EugenMayer/docker-sync/issues/41) to let `docker-sync-stack` support this out of the box, by simply calling
 
 ```
 docker-sync-stack start
 ```
 
-A good example for this is part of the boilerplate [here](https://github.com/EugenMayer/docker-sync-boilerplate/tree/master/splitted-compose)
+A good example for this is a part of the boilerplate project [here](https://github.com/EugenMayer/docker-sync-boilerplate/tree/master/splitted-compose).
