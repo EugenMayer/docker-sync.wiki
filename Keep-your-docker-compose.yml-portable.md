@@ -21,4 +21,3 @@ You can simplify this command by creating an appropriate [shell alias](https://e
 docker-sync-stack start
 ```
 
-A good example for this is a part of the boilerplate project [here](https://github.com/EugenMayer/docker-sync-boilerplate/tree/master/splitted-compose).
