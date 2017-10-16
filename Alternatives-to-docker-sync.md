@@ -9,7 +9,6 @@ Transparent, consistent, dual-sided (host -> container, container -> host) synch
 Dedicated container mounts a local directory via osxfs and runs Unison to synchronize this mount with a Docker volume.
  - [docker-magic-sync](https://github.com/mickaelperrin/docker-magic-sync)
  - [docker-sync](https://docker-sync.io) implements osxfs+unison-based sync when 'native_osx' is used as a strategy, being the default since 0.4.x. We use a special technique to achieve better performance, we sync with osxfs but the container still runs at native speed, let's call it decoupled sync.
- - [unison-diy](https://github.com/EugenMayer/docker-sync-boilerplate/pull/9) A 'do-it-yourself' Unison container. Very simple, no external dependencies. Additional logic may be required to handle the initial sync, etc.
 
 #### unison
 Unison runs both on the host and in a Docker container and synchronizes the macOS directory with a Docker container with Unison. **osxfs + unison** is a preferred alternative, because it's simpler and more reliable (bad FSEvents performance). 
