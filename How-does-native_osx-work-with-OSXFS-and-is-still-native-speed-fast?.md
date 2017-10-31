@@ -1,6 +1,6 @@
 First, take a look at this diagram:
 
-[DockerSync native_osx strategy overview](https://raw.githubusercontent.com/EugenMayer/docker-sync/master/doc/native_osx.png)
+![DockerSync native_osx strategy overview](https://raw.githubusercontent.com/EugenMayer/docker-sync/master/doc/native_osx.png)
 
 There are some important keypoints not notice here:
 
