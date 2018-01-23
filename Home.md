@@ -29,6 +29,7 @@ Also advanced topics
 * [[Complementary Projects and Tools|Complementary-projects-and-tips]]
 * [[Keep your docker-compose.yml portable|Keep-your-docker-compose.yml-portable]]
 * [[Variable Replacement / Dynamic configuration|Variable-Replace---Dynamic-Configuration]]
+* [[Improve stability by enabling monitoring]](https://github.com/EugenMayer/docker-sync/wiki/native_OSX-advanced---monitoring)
 
 ---
 
