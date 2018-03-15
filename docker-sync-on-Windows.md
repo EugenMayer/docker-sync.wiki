@@ -55,7 +55,7 @@ As the time goes by this instructions may not always be updated, still it is pre
 	As for now it's as follows:
         wget https://github.com/bcpierce00/unison/archive/v2.51.2.tar.gz
 	tar xvf v2.51.2.tar.gz
-	cd v2.51.2
+	cd unison-2.51.2
 	make UISTYLE=text
 	sudo cp src/unison /usr/local/bin/unison
 	sudo cp src/unison-fsmonitor /usr/local/bin/unison-fsmonitor
