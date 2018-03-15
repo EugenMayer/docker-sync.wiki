@@ -39,6 +39,7 @@ As the time goes by this instructions may not always be updated, still it is pre
 #### 10. Compile and install OCaml
          Before doing this please check out first the Unison release changelog and ensure that the OCaml version that 
          you're installing is compatible. (https://github.com/bcpierce00/unison/releases)
+         As for now it's as follows:
          sudo apt-get install make
          wget http://caml.inria.fr/pub/distrib/ocaml-4.06/ocaml-4.06.0.tar.gz
          tar xvf ocaml-4.06.0.tar.gz
@@ -49,7 +50,7 @@ As the time goes by this instructions may not always be updated, still it is pre
          sudo umask 022
          sudo make install
          sudo make clean
-#### 11. Install Unison
+#### 11. Compile and install Unison
         Look up to the latest Unison release (https://github.com/bcpierce00/unison/releases) and download the source code.
 	As for now it's as follows:
         wget https://github.com/bcpierce00/unison/archive/v2.51.2.tar.gz
@@ -64,7 +65,7 @@ You now have a working version of docker-sync via the Unison strategy.
 In your home directory in WSL you can link your projects from Windows (/mnt/c/blah/blah/) and run docker-sync or docker-sync-stack. 
 The rest of your workflow should be the same as before in either Command Prompt, PowerShell, or some other Windows terminal.
 
-#### 12. Sample docker-sync.yml
+#### Sample docker-sync.yml
 ```
 	version: "2"
 	options:
