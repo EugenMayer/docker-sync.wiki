@@ -1,33 +1,30 @@
+> *Windows support is still to be considered BETA - do not get to crazy if there are some bugs!*
 
-> *Windows support is still to be considered BETA - do not get to crazy if we have bugs!*
-
-
-This guide provides detailed instructions on getting docker-sync running on Ubuntu Bash for Windows (WSL). This guide likely contains errors and assumptions that may not be correct for your configuration. That said, it should get you up and running with minimal tweaks.
+This guide provides detailed instructions on getting docker-sync running on Windows Subsystem for Linux. 
+As the time goes by this instructions may not always be updated, still it is pretty straightforward and it should set you up and running with minimal tweaks.
 
 ### My Setup
-* Windows 10 Pro 1703 (creators update) **REQUIRED**
-* Docker for Windows 17.03.1-ce-win10 (11972) stable
+* Windows 10 Pro 1709 (Creators Update) _Pro SKU required for using Docker for Windows (Hyper-V)_
+* Docker for Windows CE 18.03.0-ce-rc3-win56 (16433) edge (stable version should also work fine)
+* Debian GNU/Linux (downloaded from the Windows Store)
 
 ### Directions
 
-#### 1. Enable Windows subsytem for linux
-	Windows Control Panel - Turn Windows Features on of Off
-	Check Windows Subsystem for Linux (beta) near the bottom
-#### 2. Make sure developer mode is enabled
-	Settings -> For Developers -> Ensure developer mode is selected	
-#### 3. Install Bash for Windows
-	Open command prompt and type 'lxrun /install'
-        
-**If bash for windows was already installed before the creators update you may need to [re-install](https://blogs.msdn.microsoft.com/commandline/2016/10/19/wsl-adds-ubuntu-16-04-xenial-support/) it to get the latest distro**
-
-#### 4. Launch and update Ubuntu
-	Bash on Ubuntu Windows is now an 'app' on your system. Launch it
+#### 1. Enable WSL
+	Windows Control Panel - Turn Windows features On or Off
+	Check Windows Subsystem for Linux near the bottom
+#### 2. Install a distro
+        Open the Microsoft Store and search for 'linux'.
+        You will be then able to choose and install Debian, SUSE, openSUSE, Ubuntu, etc..
+        Direct link for Debian GNU/Linux => https://www.microsoft.com/en-us/store/p/debian-gnu-linux/9msvkqc78pk6
+#### 4. Launch and update
+	The distro you choose is now an 'app' on your system. Launch it
 	Update the OS - sudo apt-get update
                     sudo apt-get upgrade	
 #### 5. Install Docker
-	Follow these instructions to install docker in WSL bash:
+	Follow these instructions to install Docker in WSL:
 	https://docs.docker.com/engine/installation/linux/ubuntu/
-	*Note the docker server doesn't work on WSL - we will expose Docker for Windows to WSL later
+	*Note the Docker Server doesn't work on WSL - we will expose Docker for Windows to WSL later
 #### 6. Install Docker Compose
 	sudo apt install docker-compose
 	Or if that does not work, follow these instructions in WSL bash:
@@ -37,19 +34,35 @@ This guide provides detailed instructions on getting docker-sync running on Ubun
 #### 8. Install docker-sync
 	sudo gem install docker-sync
 #### 9. Set your docker host as an ENV variable	
-	Add 'export DOCKER_HOST=tcp://127.0.0.1:2375' or whatever your docker host is to your .bashrc
+	Add 'export DOCKER_HOST=tcp://127.0.0.1:2375' or whatever your Docker host is to your .bashrc
 	*Note in Docker for Windows settings check 'Expose daemon on tcp://localhost:2375 without TLS' to expose docker to WSL
-#### 10. Install Unison
-	sudo apt-get install ocaml make emacs
-	wget https://github.com/bcpierce00/unison/archive/2.48.4.tar.gz
-	tar xvf 2.48.4.tar.gz
-	cd unison-2.48.4
+#### 10. Compile and install OCaml
+         Before doing this please check out first the Unison release changelog and ensure that the OCaml version that 
+         you're installing is compatible. (https://github.com/bcpierce00/unison/releases)
+         sudo apt-get install make
+         wget http://caml.inria.fr/pub/distrib/ocaml-4.06/ocaml-4.06.0.tar.gz
+         tar xvf ocaml-4.06.0.tar.gz
+         cd ocaml-4.06.0.tar.gz
+         ./configure
+         make world
+         make opt
+         sudo umask 022
+         sudo make install
+         sudo make clean
+#### 11. Install Unison
+        Look up to the latest Unison release (https://github.com/bcpierce00/unison/releases) and download the source code.
+	As for now it's as follows:
+        wget https://github.com/bcpierce00/unison/archive/v2.51.2.tar.gz
+	tar xvf v2.51.2.tar.gz
+	cd v2.51.2.tar.gz
 	make UISTYLE=text
 	sudo cp src/unison /usr/local/bin/unison
 	sudo cp src/unison-fsmonitor /usr/local/bin/unison-fsmonitor
-#### 11. Profit?
+#### 12. Profit?
 
-You now have a working version of docker-sync via the unison strategy. In your home directory in WSL you can link your projects from windows (/mnt/c/blah/blah/) and run docker-sync or docker-sync-stack. The rest of your workflow should be the same as before in either cmd or powershell, or some other windows terminal.
+You now have a working version of docker-sync via the Unison strategy. 
+In your home directory in WSL you can link your projects from Windows (/mnt/c/blah/blah/) and run docker-sync or docker-sync-stack. 
+The rest of your workflow should be the same as before in either Command Prompt, PowerShell, or some other Windows terminal.
 
 #### 12. Sample docker-sync.yml
 ```
