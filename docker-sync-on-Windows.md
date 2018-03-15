@@ -4,7 +4,7 @@ This guide provides detailed instructions on getting docker-sync running on Wind
 As the time goes by this instructions may not always be updated, still it is pretty straightforward and it should set you up and running with minimal tweaks.
 
 ### My Setup
-* Windows 10 Pro 1709 (Creators Update) _Pro SKU required for using Docker for Windows (Hyper-V)_
+* Windows 10 Pro 1709 _Pro SKU required for using Docker for Windows (Hyper-V), also update your system to the latest available version from MS_
 * Docker for Windows CE 18.03.0-ce-rc3-win56 (16433) edge (stable version should also work fine)
 * Debian GNU/Linux (downloaded from the Windows Store)
 
