@@ -47,7 +47,7 @@ As the time goes by this instructions may not always be updated, still it is pre
          ./configure
          make world
          make opt
-         sudo umask 022
+         umask 022
          sudo make install
          sudo make clean
 #### 11. Compile and install Unison
