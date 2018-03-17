@@ -1,83 +1,150 @@
-> *Windows support is still to be considered BETA - do not get to crazy if there are some bugs!*
+> *Windows support is still to be considered BETA, - do not get to crazy if there are some bugs!*
 
 This guide provides detailed instructions on getting docker-sync running on Windows Subsystem for Linux. 
-As the time goes by this instructions may not always be updated, still it is pretty straightforward and it should set you up and running with minimal tweaks.
+As the time goes by this instructions may not always be updated, still the guide is pretty straightforward and it should help set you up and running without too much hassle.
 
 ### My Setup
-* Windows 10 Pro 1709 _Pro SKU required for using Docker for Windows (Hyper-V), also update your system to the latest available version from MS_
-* Docker for Windows CE 18.03.0-ce-rc3-win56 (16433) edge (stable version should also work fine)
-* Debian GNU/Linux (downloaded from the Windows Store)
+* Windows 10 Pro 1709 
 
-### Directions
+  *Pro version required for using Docker for Windows (Hyper-V), also update your system to the latest available version from MS*
+
+* Docker for Windows CE 18.03.0-ce-rc3-win56 (16433) edge
+
+  *(stable version should also work fine)*
+
+* Debian GNU/Linux 
+
+  *(downloaded from the Windows Store)*
+
+### Let's go!
 
 #### 1. Enable WSL
-	Windows Control Panel - Turn Windows features On or Off
-	Check Windows Subsystem for Linux near the bottom
+*- Open the Windows Control Panel, search for Turn Windows features On or Off*
+*- Check Windows Subsystem for Linux near the bottom*
+
 #### 2. Install a distro
-        Open the Microsoft Store and search for 'linux'.
-        You will be then able to choose and install Debian, SUSE, openSUSE, Ubuntu, etc..
-        Direct link for Debian GNU/Linux => https://www.microsoft.com/en-us/store/p/debian-gnu-linux/9msvkqc78pk6
+
+*Open the Microsoft Store and search for 'linux'.*
+*You will be then able to choose and install Debian, SUSE, openSUSE, Ubuntu, etc..*
+[Direct link for Debian GNU/Linux](https://www.microsoft.com/en-us/store/p/debian-gnu-linux/9msvkqc78pk6) 
+
 #### 4. Launch and update
-	The distro you choose is now an 'app' on your system. Launch it
-	Update the OS - sudo apt-get update
-                    sudo apt-get upgrade	
+
+*The distro you choose is now an 'app' on your system.* 
+
+*Open the start menu and launch it, then follow the on screen instructions in order to complete the installation.*
+
+*When you have a fully working shell, update the system.*
+
+```bash
+sudo apt update
+
+sudo apt upgrade
+```
 #### 5. Install Docker
-	Follow these instructions to install Docker in WSL:
-	https://docs.docker.com/engine/installation/linux/ubuntu/
-	*Note the Docker Server doesn't work on WSL - we will expose Docker for Windows to WSL later
+*Follow the official documentation for installing Docker on Linux: (the following is for Debian)*
+
+*https://docs.docker.com/install/linux/docker-ce/debian/#install-docker-ce*
+
+*Note that the Docker Server doesn't work on the subsystem - we will then expose Docker for Windows to WSL later*
+
 #### 6. Install Docker Compose
-	sudo apt install docker-compose
-	Or if that does not work, follow these instructions in WSL bash:
-	https://docs.docker.com/compose/install/
+```bash
+sudo apt install docker-compose
+```
+*Or if that does not work, follow the official documentation:*
+*https://docs.docker.com/compose/install/*
+
 #### 7. Install Ruby and Ruby-dev
-	sudo apt-get install ruby ruby-dev
+
+```bash
+sudo apt-get install ruby ruby-dev
+```
 #### 8. Install docker-sync
-	sudo gem install docker-sync
-#### 9. Set your docker host as an ENV variable	
-	Add 'export DOCKER_HOST=tcp://127.0.0.1:2375' or whatever your Docker host is to your .bashrc
-	*Note in Docker for Windows settings check 'Expose daemon on tcp://localhost:2375 without TLS' to expose docker to WSL
+```bash
+sudo gem install docker-sync
+```
+#### 9. Set your Docker for Windows host as an ENV variable	
+
+*Open the Docker for Windows settings and check **Expose daemon on tcp://localhost:2375 without TLS***
+
+*Then type the following command in your WSL shell.*
+
+```bash
+echo "export DOCKER_HOST=tcp://127.0.0.1:2375" >> ~/.bashrc
+```
+
 #### 10. Compile and install OCaml
-         Before doing this please check out first the Unison release changelog and ensure that the OCaml version that 
-         you're installing is compatible. (https://github.com/bcpierce00/unison/releases)
-         As for now it's as follows:
-         sudo apt-get install make
-         wget http://caml.inria.fr/pub/distrib/ocaml-4.06/ocaml-4.06.0.tar.gz
-         tar xvf ocaml-4.06.0.tar.gz
-         cd ocaml-4.06.0
-         ./configure
-         make world
-         make opt
-         umask 022
-         sudo make install
-         sudo make clean
+
+*Before doing this please check out first the Unison release changelog and ensure that the OCaml version that you are going to install is compatible. (https://github.com/bcpierce00/unison/releases)*
+
+*As for now the procedure is as follows:*
+
+```bash
+sudo apt-get install make
+wget http://caml.inria.fr/pub/distrib/ocaml-4.06/ocaml-4.06.0.tar.gz
+tar xvf ocaml-4.06.0.tar.gz
+cd ocaml-4.06.0
+./configure
+make world
+umask 022
+sudo make install
+sudo make clean
+```
 #### 11. Compile and install Unison
-        Look up to the latest Unison release (https://github.com/bcpierce00/unison/releases) and download the source code.
-	As for now it's as follows:
-        wget https://github.com/bcpierce00/unison/archive/v2.51.2.tar.gz
-	tar xvf v2.51.2.tar.gz
-	cd unison-2.51.2
-	make UISTYLE=text
-	sudo cp src/unison /usr/local/bin/unison
-	sudo cp src/unison-fsmonitor /usr/local/bin/unison-fsmonitor
-#### 12. Profit?
 
-You now have a working version of docker-sync via the Unison strategy. 
-In your home directory in WSL you can link your projects from Windows (/mnt/c/blah/blah/) and run docker-sync or docker-sync-stack. 
+*Look up the latest Unison release (https://github.com/bcpierce00/unison/releases), download the source code, compile and install.*
+
+*As for now the procedure is as follows:*
+
+```bash
+wget https://github.com/bcpierce00/unison/archive/v2.51.2.tar.gz
+tar xvf v2.51.2.tar.gz
+cd unison-2.51.2
+make UISTYLE=text
+sudo cp src/unison /usr/local/bin/unison
+sudo cp src/unison-fsmonitor /usr/local/bin/unison-fsmonitor
+```
+#### 12. (bonus!) Bind custom mount points to fix Docker for Windows and WSL differences (thanks to @nickjanetakis)
+
+*You might encounter various strange problems with volumes while starting up Docker containers from WSL.*
+*If so, as a workaround you have to set up a special mountpoint inside /etc/fstab and start your container from there.*
+
+```bash
+sudo mkdir /c
+sudo mount --bind /mnt/c /c
+echo "sudo mount --bind /mnt/c /c" >> ~/.bashrc && source ~/.bashrc
+```
+*In order to automatically mount the volume without asking any password you can add a rule into your sudoers file.*
+
+```bash
+sudo visudo 
+```
+
+*Add the following at the bottom of the file, replacing "username" with your WSL username.*
+
+```bash
+username ALL=(root) NOPASSWD: /bin/mount
+```
+#### 13. Laradock? No problem!
+*If, as an example, you are using Laradock, you just need to follow the official documentation changing the sync strategy to 'unison' and adding the docker-compose.sync.yml in your .env file.*
+
+```bash
+...
+COMPOSE_PATH_SEPARATOR=;
+COMPOSE_FILE=docker-compose.yml:docker-compose.dev.yml:docker-compose.sync.yml
+...
+DOCKER_SYNC_STRATEGY=unison
+```
+
+*Then you can start syncing using **sync.sh** provided with Laradock.*
+```bash
+./sync.sh up nginx mysql phpmyadmin
+```
+
+### Done!
+
+You should now have a working version of docker-sync via the Unison strategy. 
+In your home directory in WSL you can link your projects from Windows and run docker-sync or docker-sync-stack. 
+
 The rest of your workflow should be the same as before in either Command Prompt, PowerShell, or some other Windows terminal.
-
-#### Sample docker-sync.yml
-```
-	version: "2"
-	options:
-	  verbose: true
-	syncs:
-	  app-unison-sync: # tip: add -sync and you keep consistent names als a convention
-	    sync_args: ['-perms=0'] #required for two way sync ie generators, etc
-	    sync_strategy: 'unison' 
-	    sync_host_ip: '127.0.0.1' #host ip isn't properly inferred
-	    sync_excludes: ['.gitignore', '.idea/*','.git/*', '*.coffee', '*.scss', '*.sass','*.log']
-	    src: './'
-```
-
-
-
