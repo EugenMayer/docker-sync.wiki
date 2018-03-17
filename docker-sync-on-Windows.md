@@ -12,10 +12,6 @@ As the time goes by this instructions may not always be updated, still the guide
 
   *(stable version should also work fine)*
 
-* Debian GNU/Linux 
-
-  *(downloaded from the Windows Store)*
-
 ### Let's go!
 
 #### 1. Enable WSL
