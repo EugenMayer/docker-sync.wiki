@@ -1,9 +1,12 @@
 > *Windows support is still to be considered BETA, - do not get to crazy if there are some bugs!*
 
 This guide provides detailed instructions on getting docker-sync running on Windows Subsystem for Linux. 
-As the time goes by this instructions may not always be updated, still the guide is pretty straightforward and it should help set you up and running without too much hassle.
 
-### My Setup
+As the time goes by this instructions may not be updated, so please check out also the repo's issues if you have any 'unknown' problem that is not treated in this guide. 
+
+Still the procedure is pretty straightforward and should help set you up and running without too much hassle.
+
+### My Setup (for reference)
 * Windows 10 Pro 1709 
 
   *Pro version required for using Docker for Windows (Hyper-V), also update your system to the latest available version from MS*
@@ -15,13 +18,15 @@ As the time goes by this instructions may not always be updated, still the guide
 ### Let's go!
 
 #### 1. Enable WSL
-*- Open the Windows Control Panel, search for Turn Windows features On or Off*
-*- Check Windows Subsystem for Linux near the bottom*
+*Open the Windows **Control Panel**, **Programs and Features**, click on the left on **Turn Windows features on or off** and check **Windows Subsystem for Linux** near the bottom.*
 
 #### 2. Install a distro
 
-*Open the Microsoft Store and search for 'linux'.*
+*Open the **Microsoft Store** and search for '**linux**'.*
+
 *You will be then able to choose and install Debian, SUSE, openSUSE, Ubuntu, etc..*
+
+In this guide I am using Debian GNU/Linux.
 [Direct link for Debian GNU/Linux](https://www.microsoft.com/en-us/store/p/debian-gnu-linux/9msvkqc78pk6) 
 
 #### 4. Launch and update
@@ -72,7 +77,7 @@ echo "export DOCKER_HOST=tcp://127.0.0.1:2375" >> ~/.bashrc
 
 #### 10. Compile and install OCaml
 
-*Before doing this please check out first the Unison release changelog and ensure that the OCaml version that you are going to install is compatible. (https://github.com/bcpierce00/unison/releases)*
+***Before doing this please check out first the Unison release changelog and ensure that the OCaml version that you are going to install is compatible.** (https://github.com/bcpierce00/unison/releases)*
 
 *As for now the procedure is as follows:*
 
@@ -104,6 +109,7 @@ sudo cp src/unison-fsmonitor /usr/local/bin/unison-fsmonitor
 #### 12. (bonus!) Bind custom mount points to fix Docker for Windows and WSL differences (thanks to @nickjanetakis)
 
 *You might encounter various strange problems with volumes while starting up Docker containers from WSL.*
+
 *If so, as a workaround you have to set up a special mountpoint inside /etc/fstab and start your container from there.*
 
 ```bash
@@ -125,7 +131,7 @@ username ALL=(root) NOPASSWD: /bin/mount
 #### 13. Laradock? No problem!
 *If, as an example, you are using Laradock, you just need to follow the official documentation changing the sync strategy to 'unison' and adding the docker-compose.sync.yml in your .env file.*
 
-```bash
+```yaml
 ...
 COMPOSE_PATH_SEPARATOR=;
 COMPOSE_FILE=docker-compose.yml:docker-compose.dev.yml:docker-compose.sync.yml
@@ -133,7 +139,18 @@ COMPOSE_FILE=docker-compose.yml:docker-compose.dev.yml:docker-compose.sync.yml
 DOCKER_SYNC_STRATEGY=unison
 ```
 
-*Then you can start syncing using **sync.sh** provided with Laradock.*
+_Then you need th following **'sync_args'** line in the laradock/**docker-sync.yml** file, as follows:_
+```yaml
+...
+sync_strategy: '${DOCKER_SYNC_STRATEGY}' # for osx use 'native_osx', for windows use 'unison'
+
+sync_args: ['-perms=0'] #required for two way sync ie generators, etc
+...
+```
+
+*This will allow proper synchronization between the Linux containers and your Windows host that manages permissions in a different way.
+
+Now you can start syncing using **sync.sh** provided with Laradock.*
 ```bash
 ./sync.sh up nginx mysql phpmyadmin
 ```
@@ -141,6 +158,7 @@ DOCKER_SYNC_STRATEGY=unison
 ### Done!
 
 You should now have a working version of docker-sync via the Unison strategy. 
+
 In your home directory in WSL you can link your projects from Windows and run docker-sync or docker-sync-stack. 
 
 The rest of your workflow should be the same as before in either Command Prompt, PowerShell, or some other Windows terminal.
