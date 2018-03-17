@@ -18,68 +18,68 @@ Still the procedure is pretty straightforward and should help set you up and run
 ### Let's go!
 
 #### 1. Enable WSL
-*Open the Windows **Control Panel**, **Programs and Features**, click on the left on **Turn Windows features on or off** and check **Windows Subsystem for Linux** near the bottom.*
+Open the Windows **Control Panel**, **Programs and Features**, click on the left on **Turn Windows features on or off** and check **Windows Subsystem for Linux** near the bottom.
 
 #### 2. Install a distro
 
-*Open the **Microsoft Store** and search for '**linux**'.*
+Open the **Microsoft Store** and search for '**linux**'.
 
-*You will be then able to choose and install Debian, SUSE, openSUSE, Ubuntu, etc..*
+You will be then able to choose and install Debian, SUSE, openSUSE, Ubuntu, etc..
 
 In this guide I am using Debian GNU/Linux.
 [Direct link for Debian GNU/Linux](https://www.microsoft.com/en-us/store/p/debian-gnu-linux/9msvkqc78pk6) 
 
-#### 4. Launch and update
+#### 3. Launch and update
 
-*The distro you choose is now an 'app' on your system.* 
+The distro you choose is now an 'app' on your system.
 
-*Open the start menu and launch it, then follow the on screen instructions in order to complete the installation.*
+Open the start menu and launch it, then follow the on screen instructions in order to complete the installation.
 
-*When you have a fully working shell, update the system.*
+When you have a fully working shell, update the system.
 
 ```bash
 sudo apt update
 
 sudo apt upgrade
 ```
-#### 5. Install Docker
-*Follow the official documentation for installing Docker on Linux: (the following is for Debian)*
+#### 4. Install Docker
+Follow the official documentation for installing Docker on Linux: (the following is for Debian)
 
-*https://docs.docker.com/install/linux/docker-ce/debian/#install-docker-ce*
+https://docs.docker.com/install/linux/docker-ce/debian/#install-docker-ce
 
-*Note that the Docker Server doesn't work on the subsystem - we will then expose Docker for Windows to WSL later*
+Note that the Docker Server doesn't work on the subsystem - we will then expose Docker for Windows to WSL later
 
-#### 6. Install Docker Compose
+#### 5. Install Docker Compose
 ```bash
 sudo apt install docker-compose
 ```
-*Or if that does not work, follow the official documentation:*
-*https://docs.docker.com/compose/install/*
+Or if that does not work, follow the official documentation:
+https://docs.docker.com/compose/install/
 
-#### 7. Install Ruby and Ruby-dev
+#### 6. Install Ruby and Ruby-dev
 
 ```bash
 sudo apt-get install ruby ruby-dev
 ```
-#### 8. Install docker-sync
+#### 7. Install docker-sync
 ```bash
 sudo gem install docker-sync
 ```
-#### 9. Set your Docker for Windows host as an ENV variable	
+#### 8. Set your Docker for Windows host as an ENV variable	
 
-*Open the Docker for Windows settings and check **Expose daemon on tcp://localhost:2375 without TLS***
+Open the Docker for Windows settings and check **Expose daemon on tcp://localhost:2375 without TLS**
 
-*Then type the following command in your WSL shell.*
+Then type the following command in your WSL shell.
 
 ```bash
 echo "export DOCKER_HOST=tcp://127.0.0.1:2375" >> ~/.bashrc
 ```
 
-#### 10. Compile and install OCaml
+#### 9. Compile and install OCaml
 
-***Before doing this please check out first the Unison release changelog and ensure that the OCaml version that you are going to install is compatible.** (https://github.com/bcpierce00/unison/releases)*
+**Before doing this please check out first the Unison release changelog and ensure that the OCaml version that you are going to install is compatible.** (https://github.com/bcpierce00/unison/releases)
 
-*As for now the procedure is as follows:*
+As for now the procedure is as follows:
 
 ```bash
 sudo apt-get install make
@@ -92,11 +92,11 @@ umask 022
 sudo make install
 sudo make clean
 ```
-#### 11. Compile and install Unison
+#### 10. Compile and install Unison
 
-*Look up the latest Unison release (https://github.com/bcpierce00/unison/releases), download the source code, compile and install.*
+Look up the latest Unison release (https://github.com/bcpierce00/unison/releases), download the source code, compile and install.
 
-*As for now the procedure is as follows:*
+As for now the procedure is as follows:
 
 ```bash
 wget https://github.com/bcpierce00/unison/archive/v2.51.2.tar.gz
@@ -106,30 +106,30 @@ make UISTYLE=text
 sudo cp src/unison /usr/local/bin/unison
 sudo cp src/unison-fsmonitor /usr/local/bin/unison-fsmonitor
 ```
-#### 12. (bonus!) Bind custom mount points to fix Docker for Windows and WSL differences (thanks to @nickjanetakis)
+#### 11. (bonus!) Bind custom mount points to fix Docker for Windows and WSL differences (thanks to @nickjanetakis)
 
-*You might encounter various strange problems with volumes while starting up Docker containers from WSL.*
+You might encounter various strange problems with volumes while starting up Docker containers from WSL.
 
-*If so, as a workaround you have to set up a special mountpoint inside /etc/fstab and start your container from there.*
+If so, as a workaround you have to set up a special mountpoint inside /etc/fstab and start your container from there.
 
 ```bash
 sudo mkdir /c
 sudo mount --bind /mnt/c /c
 echo "sudo mount --bind /mnt/c /c" >> ~/.bashrc && source ~/.bashrc
 ```
-*In order to automatically mount the volume without asking any password you can add a rule into your sudoers file.*
+In order to automatically mount the volume without asking any password you can add a rule into your sudoers file.
 
 ```bash
 sudo visudo 
 ```
 
-*Add the following at the bottom of the file, replacing "username" with your WSL username.*
+Add the following at the bottom of the file, replacing "username" with your WSL username.
 
 ```bash
 username ALL=(root) NOPASSWD: /bin/mount
 ```
-#### 13. Laradock? No problem!
-*If, as an example, you are using Laradock, you just need to follow the official documentation changing the sync strategy to 'unison' and adding the docker-compose.sync.yml in your .env file.*
+#### 12. Laradock? No problem!
+If, as an example, you are using Laradock, you just need to follow the official documentation changing the sync strategy to 'unison' and adding the docker-compose.sync.yml in your .env file.
 
 ```yaml
 ...
@@ -139,7 +139,7 @@ COMPOSE_FILE=docker-compose.yml:docker-compose.dev.yml:docker-compose.sync.yml
 DOCKER_SYNC_STRATEGY=unison
 ```
 
-_Then you need th following **'sync_args'** line in the laradock/**docker-sync.yml** file, as follows:_
+_Then you need to add the following **'sync_args'** line in the laradock/**docker-sync.yml** file, as follows:_
 ```yaml
 ...
 sync_strategy: '${DOCKER_SYNC_STRATEGY}' # for osx use 'native_osx', for windows use 'unison'
@@ -148,9 +148,9 @@ sync_args: ['-perms=0'] #required for two way sync ie generators, etc
 ...
 ```
 
-*This will allow proper synchronization between the Linux containers and your Windows host that manages permissions in a different way.
+This will allow proper synchronization between the Linux containers and your Windows host that manages permissions in a different way.
 
-Now you can start syncing using **sync.sh** provided with Laradock.*
+Now you can start syncing using **sync.sh** provided with Laradock.
 ```bash
 ./sync.sh up nginx mysql phpmyadmin
 ```
@@ -162,3 +162,17 @@ You should now have a working version of docker-sync via the Unison strategy.
 In your home directory in WSL you can link your projects from Windows and run docker-sync or docker-sync-stack. 
 
 The rest of your workflow should be the same as before in either Command Prompt, PowerShell, or some other Windows terminal.
+
+#### FYI - An example of a docker-sync.yml file
+```yaml
+version: "2"
+   options:
+        verbose: true
+   syncs:
+        app-unison-sync: # tip: add -sync and you keep consistent names als a convention
+        sync_args: ['-perms=0'] #required for two way sync ie generators, etc
+        sync_strategy: 'unison' 
+        sync_host_ip: '127.0.0.1' #host ip isn't properly inferred
+        sync_excludes: ['.gitignore', '.idea/*','.git/*', '*.coffee', '*.scss', '*.sass','*.log']
+        src: './'
+```
