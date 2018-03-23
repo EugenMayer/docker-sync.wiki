@@ -1,4 +1,4 @@
-> *Linux support is still to be considered BETA - do not get to crazy if we have bugs!*
+> *Linux support is still to be considered BETA - do not get too crazy if we have bugs!*
 
 ## Dependencies
 Default sync strategy for linux (native) do not need any host dependencies.
@@ -7,7 +7,7 @@ Default sync strategy for linux (native) do not need any host dependencies.
 
 Optionally, if you want to use unison, then you would need to install some more stuff.
 
-The following instruction are written for Ubuntu, if you're using other linux flavor, you might need to adjust some stuff like using a different package manager.
+The following instructions are written for Ubuntu; if you're using another linux flavor, you might need to adjust some stuff like using a different package manager.
 
 ### Using Unison Strategy
 
