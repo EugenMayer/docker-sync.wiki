@@ -88,6 +88,7 @@ tar xvf ocaml-4.06.0.tar.gz
 cd ocaml-4.06.0
 ./configure
 make world
+make opt
 umask 022
 sudo make install
 sudo make clean
