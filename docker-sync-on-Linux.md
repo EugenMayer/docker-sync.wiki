@@ -16,7 +16,7 @@ The Ubuntu package for [unison](http://packages.ubuntu.com/xenial/unison) doesn'
 ```bash
 sudo apt-get install build-essential ocaml
 wget https://github.com/bcpierce00/unison/archive/v2.51.2.tar.gz
-tar xvf 2.51.2.tar.gz
+tar xvf v2.51.2.tar.gz
 cd unison-2.51.2
 make UISTYLE=text
 sudo cp src/unison /usr/local/bin/unison
