@@ -49,12 +49,22 @@ https://docs.docker.com/install/linux/docker-ce/debian/#install-docker-ce
 
 Note that the Docker Server doesn't work on the subsystem - we will then expose Docker for Windows to WSL later
 
+_with Windows 10 > 1803 you can place a symlink to the Windows binary_
+```bash
+sudo ln -s "/mnt/c/Program Files/Docker/Docker/resources/bin/docker.exe" /usr/local/bin/docker
+```
+
 #### 5. Install Docker Compose
 ```bash
 sudo apt install docker-compose
 ```
 Or if that does not work, follow the official documentation:
 https://docs.docker.com/compose/install/
+
+_with Windows 10 > 1803 you can place a symlink to the Windows binary_
+```bash
+sudo ln -s "/mnt/c/Program Files/Docker/Docker/resources/bin/docker-compose.exe" /usr/local/bin/docker-compose
+```
 
 #### 6. Install Ruby and Ruby-dev
 
@@ -107,7 +117,11 @@ make UISTYLE=text
 sudo cp src/unison /usr/local/bin/unison
 sudo cp src/unison-fsmonitor /usr/local/bin/unison-fsmonitor
 ```
-#### 11. (bonus!) Bind custom mount points to fix Docker for Windows and WSL differences (thanks to @nickjanetakis)
+#### 11. Set Timezone if not done already
+
+Check if `/etc/localtime` is a symlink. If not run `dpkg-reconfigure tzdata` and set your correct timezone. 
+
+#### 12. (bonus!) Bind custom mount points to fix Docker for Windows and WSL differences (thanks to @nickjanetakis)
 
 You might encounter various strange problems with volumes while starting up Docker containers from WSL.
 
