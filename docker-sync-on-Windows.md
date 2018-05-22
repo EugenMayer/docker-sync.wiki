@@ -89,6 +89,10 @@ echo "export DOCKER_HOST=tcp://127.0.0.1:2375" >> ~/.bashrc
 
 **Before doing this please check out first the Unison release changelog and ensure that the OCaml version that you are going to install is compatible.** (https://github.com/bcpierce00/unison/releases)
 
+Install  build script
+```
+sudo apt-get install build-essential
+```
 As for now the procedure is as follows:
 
 ```bash
