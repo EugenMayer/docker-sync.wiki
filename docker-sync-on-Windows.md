@@ -1,4 +1,4 @@
-> *Windows support is still to be considered BETA, - do not get to crazy if there are some bugs!*
+> *Windows support is still to be considered BETA, - do not get too crazy if there are some bugs!*
 
 This guide provides detailed instructions on getting docker-sync running on Windows Subsystem for Linux. 
 
