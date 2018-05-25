@@ -2,7 +2,7 @@
 
 This guide provides detailed instructions on getting docker-sync running on Windows Subsystem for Linux. 
 
-As the time goes by this instructions may not be updated, so please check out also the repo's issues if you have any 'unknown' problem that is not treated in this guide. 
+As the time goes by these instructions may not be updated, so please also check out the repo's issues if you have any 'unknown' problem that is not treated in this guide. 
 
 Still the procedure is pretty straightforward and should help set you up and running without too much hassle.
 
