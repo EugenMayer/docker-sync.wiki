@@ -49,7 +49,7 @@ https://docs.docker.com/install/linux/docker-ce/debian/#install-docker-ce
 
 Note that the Docker Server doesn't work on the subsystem - we will then expose Docker for Windows to WSL later
 
-_with Windows 10 > 1803 you can place a symlink to the Windows binary_
+_with Windows 10 >= 1803 you can place a symlink to the Windows binary_
 ```bash
 sudo ln -s "/mnt/c/Program Files/Docker/Docker/resources/bin/docker.exe" /usr/local/bin/docker
 ```
@@ -61,7 +61,7 @@ sudo apt install docker-compose
 Or if that does not work, follow the official documentation:
 https://docs.docker.com/compose/install/
 
-_with Windows 10 > 1803 you can place a symlink to the Windows binary_
+_with Windows 10 >= 1803 you can place a symlink to the Windows binary_
 ```bash
 sudo ln -s "/mnt/c/Program Files/Docker/Docker/resources/bin/docker-compose.exe" /usr/local/bin/docker-compose
 ```
