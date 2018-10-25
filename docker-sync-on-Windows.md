@@ -72,8 +72,9 @@ sudo ln -s "/mnt/c/Program Files/Docker/Docker/resources/bin/docker-compose.exe"
 sudo apt-get install ruby ruby-dev
 ```
 #### 7. Install docker-sync
+Currently the last version of docker-sync that's working on Windows is 0.5.7.
 ```bash
-sudo gem install docker-sync
+sudo gem install docker-sync -v 0.5.7
 ```
 #### 8. Set your Docker for Windows host as an ENV variable	
 
