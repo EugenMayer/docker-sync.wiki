@@ -49,8 +49,8 @@ For more see [[installation|1. Installation]]
 ## Usage
 
 1. Check the [strategies guide](https://github.com/EugenMayer/docker-sync/wiki/8.-Strategies) to pick the optimal strategy for your project.
-1. Create a `docker-sync.yml` (`.yaml` is not supported) configuration in your project root, see: [[configuration|2. Configuration]]
-1. Adjust your `docker-compose.yml` (`.yaml` is not supported) [[as explained here.|2. Configuration]]
+1. Create a `docker-sync.yml` (`.yaml` is [not supported](https://github.com/EugenMayer/docker-sync/issues/617)) configuration in your project root, see: [[configuration|2. Configuration]]
+1. Adjust your `docker-compose.yml` (`.yaml` is [not supported](https://github.com/EugenMayer/docker-sync/issues/617)) [[as explained here.|2. Configuration]]
 1. Start the synchronisation with `docker-sync start` and let docker-sync run in the background.
 1. In a new shell run `docker-compose up`, after you start docker-sync.
 
