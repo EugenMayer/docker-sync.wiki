@@ -48,15 +48,15 @@ For more see [[installation|1. Installation]]
 
 ## Usage
 
-1. Be sure to check the [strategies guide](https://github.com/EugenMayer/docker-sync/wiki/8.-Strategies) to pick the right one for you
-1. Create a ```docker-sync.yml``` configuration in your project root, see [[configuration|2. Configuration]]
-1. Adjust your ```docker-compose.yml``` [[as explained here|2. Configuration]]
-1. start the synchronisation with ```docker-sync start``` and let docker-sync run in the background
-1. In a new shell run after you started docker-sync ```docker-compose up```
+1. Check the [strategies guide](https://github.com/EugenMayer/docker-sync/wiki/8.-Strategies) to pick the optimal strategy for your project.
+1. Create a `docker-sync.yml` (`.yaml` is not supported) configuration in your project root, see: [[configuration|2. Configuration]]
+1. Adjust your `docker-compose.yml` (`.yaml` is not supported) [[as explained here.|2. Configuration]]
+1. Start the synchronisation with `docker-sync start` and let docker-sync run in the background.
+1. In a new shell run `docker-compose up`, after you start docker-sync.
 
-Alternatively to ```docker-sync start``` you can do it all in one step
+Alternatively to `docker-sync start` you can do it all in one step:
 
-1. run ```docker-sync-stack start``` to start sync services and docker-compose at the same time
+1. Run `docker-sync-stack start` to start sync services and docker-compose at the same time.
 
 
 **You can now boldly change your code and it will all end up in the app-containers**
