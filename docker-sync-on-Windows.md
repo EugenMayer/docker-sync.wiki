@@ -148,6 +148,13 @@ Add the following at the bottom of the file, replacing "username" with your WSL 
 ```bash
 username ALL=(root) NOPASSWD: /bin/mount
 ```
+
+_with Windows 10 >= 1803 you can place a new file to /etc/wsl.conf instead_
+```[automount]
+root = /
+options = "metadata"
+```
+
 #### 12. Laradock? No problem!
 If, as an example, you are using Laradock, you just need to follow the official documentation changing the sync strategy to 'unison' and adding the docker-compose.sync.yml in your .env file.
 
