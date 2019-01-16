@@ -150,7 +150,8 @@ username ALL=(root) NOPASSWD: /bin/mount
 ```
 
 _with Windows 10 >= 1803 you can place a new file to /etc/wsl.conf instead_
-```\[automount\]
+```
+\\\[automount\\\]
 root = /
 options = "metadata"
 ```
