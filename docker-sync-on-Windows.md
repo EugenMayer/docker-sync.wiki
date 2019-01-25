@@ -88,7 +88,7 @@ echo "export DOCKER_HOST=tcp://127.0.0.1:2375" >> ~/.bashrc
 
 #### 9. Compile and install OCaml
 
-**Before doing this please check out first the Unison release changelog and ensure that the OCaml version that you are going to install is compatible.** (https://github.com/bcpierce00/unison/releases)
+**Before doing this please check out first the OCaml release changelog and ensure that the OCaml version that you are going to install is compatible.** (https://github.com/ocaml/ocaml/releases)
 
 Install  build script
 ```
