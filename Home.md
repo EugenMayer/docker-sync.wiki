@@ -44,7 +44,7 @@ For more see [[installation|1. Installation]]
 
 ## Boilerplate / Quickstart
 
-[See the boilerplate](https://github.com/EugenMayer/docker-sync-boilerplate) for a simple, working example : 
+[See the boilerplate](https://github.com/EugenMayer/docker-sync-boilerplate) for a simple, working examples.
 
 ## Usage
 
