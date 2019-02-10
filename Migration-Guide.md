@@ -1,1 +1,0 @@
-Moved to [[1.2-Upgrade-Guide]]

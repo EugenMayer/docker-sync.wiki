@@ -1,1 +1,0 @@
-**Important, the wiki is deprecated! Please use https://docker-sync.readthedocs.io/en/latest/**
