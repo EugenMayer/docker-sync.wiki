@@ -1,1 +1,1 @@
-**Important, the wiki is deprecated! Please use https://docker-sync.readthedocs.io/en/latest/**
+The wiki is deprecated, the [Documentation](https://docker-sync.readthedocs.io/en/latest/) has moved the https://docker-sync.readthedocs.io/en/latest/
